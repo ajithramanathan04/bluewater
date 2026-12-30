@@ -2,6 +2,8 @@
 
 A living ocean behind Spotify. Everything is real 3D, drawn live on your computer, and it covers the whole app rather than one screen.
 
+![A Spotify playlist with hammerheads swimming overhead](images/in-spotify.jpg)
+
 ![Bluewater in motion](images/demo.gif)
 
 ## Scenes
