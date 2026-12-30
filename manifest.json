@@ -1,0 +1,24 @@
+{
+  "name": "Bluewater",
+  "description": "A living ocean behind Spotify. Eight animated 3D scenes with whales, orcas, hammerheads, mantas and more, plus a full-screen Dive mode where every song is a dive.",
+  "preview": "preview.jpg",
+  "readme": "README.md",
+  "usercss": "user.css",
+  "schemes": "color.ini",
+  "include": [
+    "https://ajithramanathan04.github.io/bluewater/theme.js"
+  ],
+  "authors": [
+    {
+      "name": "Ajith",
+      "url": "https://github.com/ajithramanathan04"
+    }
+  ],
+  "tags": [
+    "ocean",
+    "animated",
+    "3d",
+    "dark",
+    "blue"
+  ]
+}
